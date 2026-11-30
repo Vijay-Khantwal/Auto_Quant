@@ -19,6 +19,14 @@ DEBUG = os.environ.get('DEBUG', 'False').strip().lower() in ('true', '1', 'yes',
 
 ALLOWED_HOSTS = ['*']
 
+CSRF_TRUSTED_ORIGINS = [
+    'https://*.vercel.app',
+    'http://127.0.0.1:8000',
+    'http://localhost:8000',
+]
+
+SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+
 # ---------------------------------------------------------------------------
 # Installed apps
 # ---------------------------------------------------------------------------
